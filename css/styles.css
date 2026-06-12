@@ -229,11 +229,14 @@ p + p {
 }
 
 .chapter--woven {
+  display: block;
   width: min(100% - 32px, 980px);
 }
 
 .story-photo {
+  width: min(100%, 850px);
   margin: 38px 0;
+  margin-inline: auto;
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 18px;
@@ -482,7 +485,7 @@ p + p {
   }
 
   .dedication-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .masonry-gallery {
