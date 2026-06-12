@@ -14,12 +14,19 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
       rel="stylesheet"
     />
+    <link rel="preload" as="image" href="img/5.jpeg" />
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
     <main>
       <section class="hero" id="inicio" aria-label="Inicio de la historia">
-        <img class="hero__image" src="img/5.jpeg" alt="Foto grupal de compañeros en la calle" />
+        <img
+          class="hero__image"
+          src="img/5.jpeg"
+          alt="Foto grupal de compañeros en la calle"
+          fetchpriority="high"
+          decoding="async"
+        />
         <div class="hero__overlay"></div>
         <div class="hero__content reveal">
           <p class="eyebrow">Una despedida, una historia</p>
@@ -63,6 +70,14 @@
             Gracias.
           </p>
         </div>
+        <figure class="intro-photo reveal">
+          <img
+            src="img/2.jpeg"
+            alt="Recuerdo especial del prólogo"
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
       </section>
 
       <section class="section chapter" id="capitulo-1">
@@ -125,7 +140,12 @@
         </div>
         <div class="chapter__media reveal">
           <figure class="photo-frame">
-            <img src="img/12.jpeg" alt="Grupo de compañeros celebrando juntos" />
+            <img
+              src="img/21.jpeg"
+              alt="Grupo de compañeros celebrando juntos"
+              loading="lazy"
+              decoding="async"
+            />
           </figure>
         </div>
       </section>
@@ -166,7 +186,12 @@
         </div>
 
         <figure class="story-photo reveal">
-          <img src="img/9.jpeg" alt="Compañeros durante una salida" />
+          <img
+            src="img/13.jpeg"
+            alt="Compañeros durante una salida"
+            loading="lazy"
+            decoding="async"
+          />
         </figure>
 
         <div class="reading reveal">
@@ -904,83 +929,83 @@
         </div>
 
         <div class="masonry-gallery" aria-label="Galería de recuerdos">
-          <button class="gallery-item reveal" type="button" data-src="img/1.jpeg">
-            <img src="img/1.jpeg" alt="Recuerdo compartido 1" loading="lazy" />
-          </button>
-          <button class="gallery-item reveal" type="button" data-src="img/2.jpeg">
-            <img src="img/2.jpeg" alt="Recuerdo compartido 2" loading="lazy" />
-          </button>
           <button class="gallery-item reveal" type="button" data-src="img/3.jpeg">
-            <img src="img/3.jpeg" alt="Recuerdo compartido 3" loading="lazy" />
+            <img src="img/3.jpeg" alt="Recuerdo compartido 3" loading="lazy" decoding="async" />
           </button>
           <button class="gallery-item reveal" type="button" data-src="img/4.jpeg">
-            <img src="img/4.jpeg" alt="Recuerdo compartido 4" loading="lazy" />
+            <img src="img/4.jpeg" alt="Recuerdo compartido 4" loading="lazy" decoding="async" />
           </button>
           <button class="gallery-item reveal" type="button" data-src="img/5.jpeg">
-            <img src="img/5.jpeg" alt="Recuerdo compartido 5" loading="lazy" />
+            <img src="img/5.jpeg" alt="Recuerdo compartido 5" loading="lazy" decoding="async" />
           </button>
           <button class="gallery-item reveal" type="button" data-src="img/6.jpeg">
-            <img src="img/6.jpeg" alt="Recuerdo compartido 6" loading="lazy" />
+            <img src="img/6.jpeg" alt="Recuerdo compartido 6" loading="lazy" decoding="async" />
           </button>
           <button class="gallery-item reveal" type="button" data-src="img/7.jpeg">
-            <img src="img/7.jpeg" alt="Recuerdo compartido 7" loading="lazy" />
+            <img src="img/7.jpeg" alt="Recuerdo compartido 7" loading="lazy" decoding="async" />
           </button>
           <button class="gallery-item reveal" type="button" data-src="img/8.jpeg">
-            <img src="img/8.jpeg" alt="Recuerdo compartido 8" loading="lazy" />
+            <img src="img/8.jpeg" alt="Recuerdo compartido 8" loading="lazy" decoding="async" />
           </button>
           <button class="gallery-item reveal" type="button" data-src="img/9.jpeg">
-            <img src="img/9.jpeg" alt="Recuerdo compartido 9" loading="lazy" />
+            <img src="img/9.jpeg" alt="Recuerdo compartido 9" loading="lazy" decoding="async" />
           </button>
           <button class="gallery-item reveal" type="button" data-src="img/10.jpeg">
-            <img src="img/10.jpeg" alt="Recuerdo compartido 10" loading="lazy" />
+            <img src="img/10.jpeg" alt="Recuerdo compartido 10" loading="lazy" decoding="async" />
           </button>
           <button class="gallery-item reveal" type="button" data-src="img/11.jpeg">
-            <img src="img/11.jpeg" alt="Recuerdo compartido 11" loading="lazy" />
+            <img src="img/11.jpeg" alt="Recuerdo compartido 11" loading="lazy" decoding="async" />
           </button>
           <button class="gallery-item reveal" type="button" data-src="img/12.jpeg">
-            <img src="img/12.jpeg" alt="Recuerdo compartido 12" loading="lazy" />
+            <img src="img/12.jpeg" alt="Recuerdo compartido 12" loading="lazy" decoding="async" />
           </button>
           <button class="gallery-item reveal" type="button" data-src="img/13.jpeg">
-            <img src="img/13.jpeg" alt="Recuerdo compartido 13" loading="lazy" />
+            <img src="img/13.jpeg" alt="Recuerdo compartido 13" loading="lazy" decoding="async" />
           </button>
           <button class="gallery-item reveal" type="button" data-src="img/14.jpeg">
-            <img src="img/14.jpeg" alt="Recuerdo compartido 14" loading="lazy" />
+            <img src="img/14.jpeg" alt="Recuerdo compartido 14" loading="lazy" decoding="async" />
           </button>
           <button class="gallery-item reveal" type="button" data-src="img/15.jpeg">
-            <img src="img/15.jpeg" alt="Recuerdo compartido 15" loading="lazy" />
+            <img src="img/15.jpeg" alt="Recuerdo compartido 15" loading="lazy" decoding="async" />
           </button>
           <button class="gallery-item reveal" type="button" data-src="img/16.jpeg">
-            <img src="img/16.jpeg" alt="Recuerdo compartido 16" loading="lazy" />
+            <img src="img/16.jpeg" alt="Recuerdo compartido 16" loading="lazy" decoding="async" />
           </button>
           <button class="gallery-item reveal" type="button" data-src="img/17.jpeg">
-            <img src="img/17.jpeg" alt="Recuerdo compartido 17" loading="lazy" />
+            <img src="img/17.jpeg" alt="Recuerdo compartido 17" loading="lazy" decoding="async" />
           </button>
           <button class="gallery-item reveal" type="button" data-src="img/18.jpeg">
-            <img src="img/18.jpeg" alt="Recuerdo compartido 18" loading="lazy" />
+            <img src="img/18.jpeg" alt="Recuerdo compartido 18" loading="lazy" decoding="async" />
           </button>
           <button class="gallery-item reveal" type="button" data-src="img/19.jpeg">
-            <img src="img/19.jpeg" alt="Recuerdo compartido 19" loading="lazy" />
+            <img src="img/19.jpeg" alt="Recuerdo compartido 19" loading="lazy" decoding="async" />
           </button>
           <button class="gallery-item reveal" type="button" data-src="img/20.jpeg">
-            <img src="img/20.jpeg" alt="Recuerdo compartido 20" loading="lazy" />
+            <img src="img/20.jpeg" alt="Recuerdo compartido 20" loading="lazy" decoding="async" />
           </button>
           <button class="gallery-item reveal" type="button" data-src="img/21.jpeg">
-            <img src="img/21.jpeg" alt="Recuerdo compartido 21" loading="lazy" />
+            <img src="img/21.jpeg" alt="Recuerdo compartido 21" loading="lazy" decoding="async" />
           </button>
           <button class="gallery-item reveal" type="button" data-src="img/22.jpeg">
-            <img src="img/22.jpeg" alt="Recuerdo compartido 22" loading="lazy" />
+            <img src="img/22.jpeg" alt="Recuerdo compartido 22" loading="lazy" decoding="async" />
           </button>
           <button class="gallery-item reveal" type="button" data-src="img/23.jpeg">
-            <img src="img/23.jpeg" alt="Recuerdo compartido 23" loading="lazy" />
+            <img src="img/23.jpeg" alt="Recuerdo compartido 23" loading="lazy" decoding="async" />
           </button>
           <button class="gallery-item reveal" type="button" data-src="img/24.jpeg">
-            <img src="img/24.jpeg" alt="Recuerdo compartido 24" loading="lazy" />
+            <img src="img/24.jpeg" alt="Recuerdo compartido 24" loading="lazy" decoding="async" />
           </button>
         </div>
       </section>
 
       <section class="finale" id="final" aria-label="Mensaje final">
-        <img class="finale__image" src="img/1.jpeg" alt="Amy mirando el paisaje" />
+        <img
+          class="finale__image"
+          src="img/1.jpeg"
+          alt="Amy mirando el paisaje"
+          loading="lazy"
+          decoding="async"
+        />
         <div class="finale__overlay"></div>
         <div class="finale__content reveal">
           <p>No os preocupéis por mí.</p>
@@ -992,7 +1017,7 @@
       </section>
     </main>
 
-    <div class="lightbox" aria-hidden="true" role="dialog" aria-label="Imagen ampliada">
+    <div class="lightbox" aria-hidden="true" aria-modal="true" role="dialog" aria-label="Imagen ampliada">
       <button class="lightbox__close" type="button" aria-label="Cerrar imagen">×</button>
       <img class="lightbox__image" src="" alt="" />
     </div>

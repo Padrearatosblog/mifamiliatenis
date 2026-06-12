@@ -3,6 +3,7 @@ const galleryItems = document.querySelectorAll(".gallery-item");
 const lightbox = document.querySelector(".lightbox");
 const lightboxImage = document.querySelector(".lightbox__image");
 const lightboxClose = document.querySelector(".lightbox__close");
+let activeGalleryItem = null;
 
 const revealObserver = new IntersectionObserver(
   (entries) => {
@@ -21,7 +22,8 @@ const revealObserver = new IntersectionObserver(
 
 revealElements.forEach((element) => revealObserver.observe(element));
 
-function openLightbox(src, alt) {
+function openLightbox(src, alt, trigger) {
+  activeGalleryItem = trigger;
   lightboxImage.src = src;
   lightboxImage.alt = alt;
   lightbox.classList.add("is-open");
@@ -36,12 +38,17 @@ function closeLightbox() {
   document.body.classList.remove("lightbox-open");
   lightboxImage.src = "";
   lightboxImage.alt = "";
+
+  if (activeGalleryItem) {
+    activeGalleryItem.focus();
+    activeGalleryItem = null;
+  }
 }
 
 galleryItems.forEach((item) => {
   item.addEventListener("click", () => {
     const image = item.querySelector("img");
-    openLightbox(item.dataset.src, image.alt);
+    openLightbox(item.dataset.src, image.alt, item);
   });
 });
 

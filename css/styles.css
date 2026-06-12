@@ -175,6 +175,20 @@ p + p {
   padding-top: 104px;
 }
 
+.intro-photo {
+  width: min(100%, 520px);
+  margin: 42px auto 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+}
+
+.intro-photo img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
 .reading {
   width: min(100%, 850px);
   margin-inline: auto;
@@ -437,6 +451,187 @@ p + p {
 .reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+@media (max-width: 619px) {
+  body {
+    line-height: 1.68;
+  }
+
+  .hero {
+    place-items: end center;
+  }
+
+  .hero__image {
+    object-position: 54% center;
+  }
+
+  .hero__overlay {
+    background:
+      linear-gradient(180deg, rgba(15, 15, 15, 0.28), rgba(15, 15, 15, 0.9)),
+      radial-gradient(circle at 50% 30%, rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.78));
+  }
+
+  .hero__content {
+    width: min(100% - 28px, 920px);
+    padding: 78px 0 58px;
+  }
+
+  .eyebrow,
+  .chapter-label {
+    margin-bottom: 14px;
+    font-size: 0.68rem;
+    letter-spacing: 0.14em;
+  }
+
+  h1 {
+    font-size: 2rem;
+    line-height: 1.12;
+  }
+
+  h2 {
+    margin-bottom: 22px;
+    font-size: 1.86rem;
+  }
+
+  h3 {
+    font-size: 1.16rem;
+  }
+
+  p {
+    font-size: 0.98rem;
+  }
+
+  p + p {
+    margin-top: 18px;
+  }
+
+  .button {
+    width: min(100%, 260px);
+    min-height: 46px;
+    margin-top: 28px;
+  }
+
+  .section {
+    width: min(100% - 28px, 1120px);
+    padding: 72px 0;
+  }
+
+  .section--intro {
+    padding-top: 80px;
+  }
+
+  .intro-photo {
+    margin-top: 34px;
+    border-radius: 14px;
+  }
+
+  .section-heading {
+    margin-bottom: 34px;
+  }
+
+  .chapter {
+    gap: 28px;
+  }
+
+  .chapter__media {
+    width: 100%;
+  }
+
+  .photo-frame,
+  .story-photo,
+  .gallery-item,
+  .dedication-card {
+    border-radius: 14px;
+  }
+
+  .story-photo {
+    margin: 32px auto;
+  }
+
+  .story-photo img {
+    height: auto;
+    aspect-ratio: 3 / 4;
+  }
+
+  .chapter-emotional {
+    padding: 82px 16px 88px;
+  }
+
+  .emotional-card {
+    padding: 14px 0;
+  }
+
+  .emotional-card p:not(.chapter-label) {
+    font-size: 0.99rem;
+  }
+
+  .emotional-card p + p,
+  .section--collective .reading p + p {
+    margin-top: 16px;
+  }
+
+  .dedication-grid {
+    gap: 14px;
+  }
+
+  .dedication-card::before {
+    margin: 20px 18px 0;
+  }
+
+  .dedication-card div {
+    padding: 18px 18px 22px;
+  }
+
+  .dedication-card p {
+    font-size: 0.94rem;
+    line-height: 1.62;
+  }
+
+  .masonry-gallery {
+    column-gap: 12px;
+  }
+
+  .gallery-item {
+    margin-bottom: 12px;
+  }
+
+  .finale__image {
+    object-position: center 42%;
+  }
+
+  .finale__content {
+    width: min(100% - 28px, 760px);
+    padding: 68px 0;
+  }
+
+  .finale__content p {
+    font-size: 1.62rem;
+    line-height: 1.24;
+  }
+
+  .finale__content p + p {
+    margin-top: 16px;
+  }
+
+  .finale__content span {
+    margin-top: 28px;
+    font-size: 1.18rem;
+  }
+
+  .lightbox {
+    padding: 12px;
+  }
+
+  .lightbox__image {
+    max-height: 80svh;
+    border-radius: 12px;
+  }
+
+  .lightbox__close {
+    top: 12px;
+    right: 12px;
+  }
 }
 
 @media (min-width: 620px) {
